@@ -1,0 +1,3 @@
+model,detik_training,precision,recall,mAP50,mAP50_95,precision_with_mask,recall_with_mask,precision_without_mask,recall_without_mask,FPS_prediksi_batch1
+yolov8n,1403.36,0.91382,0.86,0.94144,0.69554,0.99461,0.76,0.83303,0.96,40.3216
+yolov8s,3020.41,0.94694,0.8472,0.94476,0.717,1.0,0.73441,0.89388,0.96,17.43434

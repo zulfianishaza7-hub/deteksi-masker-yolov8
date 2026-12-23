@@ -1,0 +1,16 @@
+/*
+!/.gitignore
+!/README.md
+!/*.py
+!/requirements.txt
+!/dataset/
+/dataset/*
+!/dataset/data.yaml
+!/runs/
+/runs/*
+!/runs/perbandingan_30/
+/runs/perbandingan_30/*
+!/runs/perbandingan_30/perbandingan.csv
+!/docs/
+/docs/*
+!/docs/*.md
